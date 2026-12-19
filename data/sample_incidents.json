@@ -1,0 +1,23 @@
+[
+  {
+    "id": "INC-101",
+    "title": "Database Connection Exhaustion",
+    "symptoms": "API requests intermittently fail with 503 errors and database connection timeouts. Application logs show requests waiting for a connection from an exhausted database connection pool during traffic spikes.",
+    "root_cause": "Connection pool exhaustion",
+    "resolution": "Corrected connection pool configuration"
+  },
+  {
+    "id": "INC-102",
+    "title": "API Response Latency",
+    "symptoms": "API requests experiencing increased latency. Endpoint timing traces show slow database queries holding request threads for several seconds before responses complete.",
+    "root_cause": "Slow database queries",
+    "resolution": "Identified and optimized slow queries"
+  },
+  {
+    "id": "INC-103",
+    "title": "Authentication Service Failure",
+    "symptoms": "Intermittent authentication failures for users across services. Authentication service logs show token validation and outbound credential errors after a credential rotation.",
+    "root_cause": "Expired service credentials",
+    "resolution": "Renewed credentials and verified service connectivity"
+  }
+]

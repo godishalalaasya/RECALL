@@ -6,9 +6,9 @@
 
 RECALL is an AI agent that investigates software incidents using persistent memory. Engineers submit an error or log, RECALL retrieves similar past incidents from **Hindsight**, and **Groq** reasons about the new incident using only that retrieved experience. When the engineer confirms a resolution, RECALL saves it, so the next investigation is better informed.
 
-- **Demo video:** `<ADD LINK>`
-- **Live repo:** `<ADD GITHUB URL>`
-- **Team / Author:** `<ADD NAMES>`
+- **Demo video:** _To be added after recording (script in `DEMO_SCRIPT.md`)_
+- **Live repo:** https://github.com/godishalalaasya/RECALL
+- **Team / Author:** Laasya Godishala
 
 ---
 
@@ -135,7 +135,7 @@ RECALL/
 **Prerequisites:** Python 3.10+, Git, a Hindsight Cloud account, a Groq account.
 
 ```powershell
-git clone <YOUR_REPO_URL>
+git clone https://github.com/godishalalaasya/RECALL.git
 cd RECALL
 
 python -m venv .venv
