@@ -126,6 +126,8 @@ RECALL/
 ├── .gitignore
 ├── DEMO_SCRIPT.md          # 3-minute demo script
 ├── README.md
+├── tests/
+│   └── test_recall.py       # Mocked unit tests for memory, agent, and grounding
 └── data/
     └── sample_incidents.json
 ```
@@ -197,6 +199,12 @@ Expected: `PASS`. This retains one incident and recalls it using a different wor
 
 ```powershell
 python test_agent.py
+```
+
+**Automated unit tests (no API keys needed)**
+
+```powershell
+python -m unittest discover -s tests -v
 ```
 
 **Step 4: launch the app**
